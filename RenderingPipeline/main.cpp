@@ -41,8 +41,7 @@ int main(int argc, char** argv){
 
 
 	SDL_GLContext glContext = SDL_GL_CreateContext(window);
-	glewExperimental = GL_TRUE;
-	glewInit();
+	
 
 	bool close = false;
 

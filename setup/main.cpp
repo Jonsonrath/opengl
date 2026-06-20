@@ -43,8 +43,7 @@ int main(int argc, char** argv){
 	SDL_GL_SetAttribute(SDL_GL_CONTEXT_PROFILE_MASK, SDL_GL_CONTEXT_PROFILE_CORE);
 
 	SDL_GLContext glContext = SDL_GL_CreateContext(window);
-	glewExperimental = GL_TRUE;
-	glewInit();
+	
 
 	bool close = false;
 
