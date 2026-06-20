@@ -1,0 +1,1 @@
+g++ -g -std=c++17 main.cpp -o main -lGL -lSDL2 -lGLEW
